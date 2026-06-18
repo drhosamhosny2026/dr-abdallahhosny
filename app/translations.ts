@@ -218,7 +218,7 @@ export const T = {
         { value: '13+', label: 'Years in Project Controls & Infrastructure' },
         { value: 'PhD', label: 'Construction Engineering · Project Management' },
         { value: 'FIDIC', label: 'Contracts Practitioner · FCP 2026' },
-        { value: '4+', label: 'Peer-Reviewed Publications' },
+        { value: '7', label: 'Peer-Reviewed Publications' },
       ],
       education: [
         {
@@ -634,7 +634,7 @@ export const T = {
         { value: '١٣+', label: 'سنوات في ضبط المشاريع والبنية التحتية' },
         { value: 'PhD', label: 'هندسة إنشائية · إدارة المشاريع' },
         { value: 'FIDIC', label: 'ممارس عقود · FCP 2026' },
-        { value: '٤+', label: 'أبحاث محكّمة منشورة' },
+        { value: '٧', label: 'أبحاث محكّمة منشورة' },
       ],
       education: [
         {

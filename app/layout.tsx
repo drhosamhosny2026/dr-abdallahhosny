@@ -15,18 +15,20 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://abdallahhosny.com"),
+  metadataBase: new URL("https://dr-abdallahhosny.vercel.app"),
   title: "Abdallah Hosny — Project Controls & Planning Leader",
   description:
-    "Abdallah Hosny is a Project Controls & Planning Leader with 10+ years of experience in MEP, infrastructure, and mega-projects across Egypt and Saudi Arabia.",
+    "Abdallah Hosny is a Project Controls & Planning Leader with 13+ years of experience in project controls, planning and infrastructure mega-projects across Egypt and Saudi Arabia.",
   keywords: [
     "Abdallah Hosny",
     "Project Controls",
-    "Planning Engineer",
-    "MEP Projects",
-    "Construction Management",
+    "Planning",
     "Primavera P6",
+    "FIDIC",
     "Cost Control",
+    "EVM",
+    "Delay Analysis",
+    "Construction Management",
     "Saudi Arabia",
     "Egypt",
   ],
@@ -35,10 +37,10 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://abdallahhosny.com",
+    url: "https://dr-abdallahhosny.vercel.app",
     title: "Abdallah Hosny — Project Controls & Planning Leader",
     description:
-      "Project Controls & Planning Leader. 10+ years in MEP & infrastructure mega-projects.",
+      "Project Controls & Planning Leader. 13+ years in project controls & infrastructure mega-projects.",
     siteName: "Abdallah Hosny",
     // OG image is auto-discovered from app/opengraph-image.tsx
   },
@@ -46,7 +48,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Abdallah Hosny — Project Controls & Planning Leader",
     description:
-      "Project Controls & Planning Leader. 10+ years in MEP & infrastructure mega-projects.",
+      "Project Controls & Planning Leader. 13+ years in project controls & infrastructure mega-projects.",
     // Twitter image is auto-discovered from app/opengraph-image.tsx
   },
   icons: {
@@ -55,7 +57,7 @@ export const metadata: Metadata = {
     ],
   },
   alternates: {
-    canonical: "https://abdallahhosny.com",
+    canonical: "https://dr-abdallahhosny.vercel.app",
   },
   robots: {
     index: true,
