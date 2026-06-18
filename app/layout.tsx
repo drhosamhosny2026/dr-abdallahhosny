@@ -18,17 +18,18 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://dr-abdallahhosny.vercel.app"),
   title: "Abdallah Hosny — Project Controls & Planning Leader",
   description:
-    "Abdallah Hosny is a Project Controls & Planning Leader with 13+ years of experience in project controls, planning and infrastructure mega-projects across Egypt and Saudi Arabia.",
+    "Abdallah Hosny is a Project Controls & Planning Leader with 13+ years of experience in planning, scheduling, cost control and infrastructure delivery across Egypt and Saudi Arabia.",
   keywords: [
     "Abdallah Hosny",
     "Project Controls",
     "Planning",
+    "Scheduling",
     "Primavera P6",
-    "FIDIC",
     "Cost Control",
     "EVM",
     "Delay Analysis",
-    "Construction Management",
+    "FIDIC",
+    "Construction Project Management",
     "Saudi Arabia",
     "Egypt",
   ],
@@ -40,7 +41,7 @@ export const metadata: Metadata = {
     url: "https://dr-abdallahhosny.vercel.app",
     title: "Abdallah Hosny — Project Controls & Planning Leader",
     description:
-      "Project Controls & Planning Leader. 13+ years in project controls & infrastructure mega-projects.",
+      "Project Controls & Planning Leader. 13+ years in infrastructure mega-projects across Egypt & Saudi Arabia.",
     siteName: "Abdallah Hosny",
     // OG image is auto-discovered from app/opengraph-image.tsx
   },
@@ -48,7 +49,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Abdallah Hosny — Project Controls & Planning Leader",
     description:
-      "Project Controls & Planning Leader. 13+ years in project controls & infrastructure mega-projects.",
+      "Project Controls & Planning Leader. 13+ years in infrastructure mega-projects across Egypt & Saudi Arabia.",
     // Twitter image is auto-discovered from app/opengraph-image.tsx
   },
   icons: {

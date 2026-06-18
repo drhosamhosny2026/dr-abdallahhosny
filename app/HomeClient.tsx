@@ -1004,52 +1004,55 @@ export default function HomeClient() {
         </div>
       </section>
 
-      {/* ── ASCENDRA SIGNATURE ──────────────────────────────────── */}
-      <footer className="bg-[#0B1D33] border-t border-white/10 py-16 lg:py-20">
-        <div className="flex flex-col items-center text-center gap-5 px-6">
+      {/* ── FOOTER ──────────────────────────────────────────────── */}
+      <footer className="bg-[#0B1D33]">
+        <div className="max-w-6xl mx-auto px-6 lg:px-12">
 
-          {/* Eyebrow */}
-          <p className="text-[10px] uppercase tracking-[0.30em] font-semibold text-[#8A97A8]">
-            {t.footer.ascendraEyebrow}
-          </p>
+          {/* Top rule */}
+          <div className="h-px bg-[#22354F]" />
 
-          {/* Logo mark */}
-          <Image
-            src="/ASCENDRA_mark_gold_transparent.svg"
-            alt="ASCENDRA"
-            width={72}
-            height={72}
-            className="opacity-90"
-          />
+          {/* Row 1: owner left | ASCENDRA right */}
+          <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 py-8">
 
-          {/* Wordmark */}
-          <p className="text-[clamp(1.6rem,4vw,2.4rem)] font-bold tracking-[0.32em] uppercase
-                        text-[#F3E7CB] [font-family:Georgia,'Times_New_Roman',serif]">
-            {t.footer.ascendraWordmark}
-          </p>
+            {/* Left — site owner */}
+            <div>
+              <p className="text-[1.6rem] font-bold text-[#F3E7CB] [font-family:Georgia,'Times_New_Roman',serif]">
+                Abdallah Hosny
+              </p>
+              <p className="text-[13px] tracking-[0.18em] uppercase text-[#8A97A8] mt-1">
+                PROJECT CONTROLS · PLANNING · DELIVERY
+              </p>
+            </div>
 
-          {/* Gold underline */}
-          <div className="w-20 h-[2px] rounded-full bg-[#D4AF37]" />
+            {/* Right — ASCENDRA lockup */}
+            <div className="flex flex-col items-start md:items-end">
+              <div className="flex items-center gap-3">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/ascendra-logo-gold.svg" alt="ASCENDRA" width={40} height={40} />
+                <p className="text-[1.6rem] font-bold tracking-[0.28em] uppercase text-[#F3E7CB] [font-family:Georgia,'Times_New_Roman',serif]">
+                  ASCENDRA
+                </p>
+              </div>
+              <a
+                href="https://ascendrabyhosam.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[13px] font-semibold text-[#E8B84B] hover:opacity-75 transition-opacity duration-200 mt-1.5"
+              >
+                ascendrabyhosam.com ↗
+              </a>
+            </div>
 
-          {/* Link */}
-          <a
-            href={t.footer.ascendraLinkHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 text-[13px] font-semibold
-                       text-[#E0A82E] hover:opacity-75 transition-opacity duration-200"
-          >
-            {t.footer.ascendraLinkLabel}
-            <svg width="11" height="11" viewBox="0 0 11 11" fill="none" aria-hidden="true">
-              <path d="M1.5 9.5L9.5 1.5M6 1.5h3.5v3.5" stroke="currentColor"
-                    strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-          </a>
+          </div>
 
-          {/* Copyright */}
-          <p className="text-[10px] mt-2 text-[#8A97A8]">
-            {t.footer.tagline}
-          </p>
+          {/* Mid rule */}
+          <div className="h-px bg-[#22354F]" />
+
+          {/* Row 3: copyright | designed by */}
+          <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-2 py-5 text-[13px] text-[#8A97A8]">
+            <p>© 2026 Abdallah Hosny. All rights reserved.</p>
+            <p className="uppercase tracking-[0.12em]">Designed &amp; Developed by ASCENDRA</p>
+          </div>
 
         </div>
       </footer>
