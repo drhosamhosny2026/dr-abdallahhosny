@@ -291,6 +291,209 @@ export default function HomeClient() {
         </div>
       </section>
 
+      {/* ── STATS BAR ───────────────────────────────────────────── */}
+      <section className="bg-[#0B1F3A] border-t border-white/10 py-10 lg:py-14">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+          <div className="grid grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-white/10">
+            {t.statsBar.items.map(({ value, label }) => (
+              <div key={label} className="flex flex-col items-center text-center py-6 px-6">
+                <span className="text-[clamp(2rem,4vw,2.8rem)] font-bold text-[#D4A017] leading-none tracking-tight mb-2">
+                  {value}
+                </span>
+                <span className="text-[11px] uppercase tracking-[0.18em] text-[#94A3B8] font-semibold leading-snug">
+                  {label}
+                </span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── TRACK RECORD ────────────────────────────────────────── */}
+      <section className="py-24 lg:py-32 bg-[#F8F9FA] border-t border-[#E2E8F0]">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+
+          <div className="max-w-2xl mb-14 lg:mb-16">
+            <span className="inline-block text-[11px] uppercase tracking-[0.22em] text-[#D4A017] font-semibold mb-4">
+              {t.trackRecord.sectionLabel}
+            </span>
+            <h2 className="text-[clamp(1.75rem,4vw,2.9rem)] font-bold text-[#0B1F3A] leading-[1.15] tracking-tight mb-5">
+              {t.trackRecord.h2}
+            </h2>
+            <p className="text-[16px] leading-[1.82] text-[#64748B]">
+              {t.trackRecord.sub}
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            {t.trackRecord.cards.map(({ number, title, scope, scale }) => (
+              <div
+                key={number}
+                className="group flex flex-col bg-white border border-[#E2E8F0]
+                           rounded-2xl p-7
+                           hover:border-[#0B1F3A]/20 hover:shadow-lg hover:shadow-[#0B1F3A]/5
+                           transition-all duration-300"
+              >
+                <div className="flex items-start justify-between mb-5">
+                  <span className="text-[11px] font-bold text-[#D4A017] tracking-[0.18em]">{number}</span>
+                  <span className="text-[10px] uppercase tracking-[0.14em] text-[#94A3B8] font-semibold text-right leading-snug max-w-[130px]">
+                    {scale}
+                  </span>
+                </div>
+                <h3 className="text-[16px] font-bold text-[#0B1F3A] leading-snug mb-3 flex-1">
+                  {title}
+                </h3>
+                <p className="text-[13px] leading-[1.72] text-[#64748B] group-hover:text-[#475569] transition-colors duration-300 border-t border-[#F1F5F9] pt-4 mt-auto">
+                  {scope}
+                </p>
+              </div>
+            ))}
+          </div>
+
+        </div>
+      </section>
+
+      {/* ── EXPERTISE ───────────────────────────────────────────── */}
+      <section id="expertise" className="py-24 lg:py-32 bg-[#0B1F3A]">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+
+          <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-14 lg:mb-16">
+            <div className="max-w-xl">
+              <span className="inline-block text-[11px] uppercase tracking-[0.22em] text-[#D4A017] font-semibold mb-4">
+                {t.expertise.sectionLabel}
+              </span>
+              <h2 className="text-[clamp(1.75rem,4vw,2.9rem)] font-bold text-white leading-[1.15] tracking-tight">
+                {t.expertise.h2}
+              </h2>
+            </div>
+            <p className="text-[15px] leading-[1.78] text-[#94A3B8] max-w-[360px] lg:text-right">
+              {t.expertise.subCopy}
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {t.expertise.cards.map(({ number, title, domain, why, what, tags }) => (
+              <div
+                key={number}
+                className="group relative flex flex-col bg-white/5 border border-white/10
+                           rounded-2xl p-7 overflow-hidden
+                           hover:bg-white/[0.08] hover:border-[#D4A017]/40
+                           transition-all duration-300"
+              >
+                <div className="absolute inset-0 opacity-0 group-hover:opacity-100
+                                transition-opacity duration-300 pointer-events-none
+                                bg-[radial-gradient(ellipse_at_top_right,rgba(212,160,23,0.07),transparent_65%)]" />
+
+                <div className="flex items-start justify-between mb-6">
+                  <span className="text-[11px] font-bold text-[#D4A017] tracking-[0.18em]">{number}</span>
+                  <span className="text-[10px] uppercase tracking-[0.14em] text-[#475569] font-semibold text-right leading-snug max-w-[120px]">
+                    {domain}
+                  </span>
+                </div>
+
+                <h3 className="text-[18px] font-bold text-white leading-snug mb-4
+                               group-hover:text-[#F0C84A] transition-colors duration-300">
+                  {title}
+                </h3>
+
+                <div className="border-l-2 border-[#D4A017]/50 group-hover:border-[#D4A017] pl-4 mb-5 transition-colors duration-300">
+                  <p className="text-[13px] font-semibold text-[#CBD5E1] leading-[1.65] italic">{why}</p>
+                </div>
+
+                <p className="text-[13px] leading-[1.78] text-[#64748B] group-hover:text-[#94A3B8] transition-colors duration-300 flex-1">
+                  {what}
+                </p>
+
+                <div className="flex flex-wrap gap-1.5 mt-6 pt-5 border-t border-white/[0.07]">
+                  {tags.map((tag) => (
+                    <span
+                      key={tag}
+                      className="text-[10px] font-semibold uppercase tracking-[0.12em]
+                                 text-[#475569] group-hover:text-[#94A3B8]
+                                 bg-white/5 rounded-md px-2.5 py-1
+                                 transition-colors duration-300"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-12 flex justify-center">
+            <a
+              href="#contact"
+              className="inline-flex items-center gap-2 border border-white/20 text-white
+                         px-6 py-3.5 rounded-lg text-[14px] font-semibold
+                         hover:bg-white/10 hover:border-white/30 transition-all duration-200"
+            >
+              {t.expertise.workWithMe}
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"
+                   className={isAr ? 'rotate-180' : ''}>
+                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+      {/* ── RESEARCH & PUBLICATIONS ─────────────────────────────── */}
+      <section className="py-24 lg:py-32 bg-[#F8F9FA] border-t border-[#E2E8F0]">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+
+          <div className="max-w-2xl mb-14 lg:mb-16">
+            <span className="inline-block text-[11px] uppercase tracking-[0.22em] text-[#D4A017] font-semibold mb-4">
+              {t.research.sectionLabel}
+            </span>
+            <h2 className="text-[clamp(1.75rem,4vw,2.9rem)] font-bold text-[#0B1F3A] leading-[1.15] tracking-tight mb-5">
+              {t.research.h2}
+            </h2>
+            <p className="text-[16px] leading-[1.82] text-[#64748B]">
+              {t.research.sub}
+            </p>
+          </div>
+
+          <div className="divide-y divide-[#E2E8F0]">
+            {t.research.papers.map(({ number, title, venue, fileUrl }) => (
+              <div
+                key={number}
+                className="group flex items-start gap-6 py-6 rounded-xl
+                           px-4 -mx-4 hover:bg-white transition-all duration-200"
+              >
+                <span className="flex-shrink-0 text-[11px] font-bold text-[#D4A017] tracking-[0.18em] pt-0.5 w-6">
+                  {number}
+                </span>
+                <div className="flex-1 min-w-0">
+                  <h3 className="text-[15px] font-semibold text-[#0B1F3A] leading-snug mb-1.5">
+                    {title}
+                  </h3>
+                  <p className="text-[12.5px] text-[#94A3B8] font-medium">{venue}</p>
+                </div>
+                {fileUrl && (
+                  <a
+                    href={fileUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex-shrink-0 inline-flex items-center gap-1.5 text-[11.5px] font-semibold
+                               text-[#D4A017] hover:text-[#0B1F3A] transition-colors duration-200 mt-0.5"
+                  >
+                    {t.research.viewPaper}
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                      <polyline points="7 10 12 15 17 10" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                      <line x1="12" y1="15" x2="12" y2="3" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                    </svg>
+                  </a>
+                )}
+              </div>
+            ))}
+          </div>
+
+        </div>
+      </section>
+
       {/* ── PROFESSIONAL JOURNEY ────────────────────────────────── */}
       <section id="journey" className="py-24 lg:py-32 bg-white border-t border-[#E2E8F0]">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
@@ -472,92 +675,6 @@ export default function HomeClient() {
               ))}
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* ── EXPERTISE ───────────────────────────────────────────── */}
-      <section id="expertise" className="py-24 lg:py-32 bg-[#0B1F3A]">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
-
-          <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-14 lg:mb-16">
-            <div className="max-w-xl">
-              <span className="inline-block text-[11px] uppercase tracking-[0.22em] text-[#D4A017] font-semibold mb-4">
-                {t.expertise.sectionLabel}
-              </span>
-              <h2 className="text-[clamp(1.75rem,4vw,2.9rem)] font-bold text-white leading-[1.15] tracking-tight">
-                {t.expertise.h2}
-              </h2>
-            </div>
-            <p className="text-[15px] leading-[1.78] text-[#94A3B8] max-w-[360px] lg:text-right">
-              {t.expertise.subCopy}
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            {t.expertise.cards.map(({ number, title, domain, why, what, tags }) => (
-              <div
-                key={number}
-                className="group relative flex flex-col bg-white/5 border border-white/10
-                           rounded-2xl p-7 overflow-hidden
-                           hover:bg-white/[0.08] hover:border-[#D4A017]/40
-                           transition-all duration-300"
-              >
-                <div className="absolute inset-0 opacity-0 group-hover:opacity-100
-                                transition-opacity duration-300 pointer-events-none
-                                bg-[radial-gradient(ellipse_at_top_right,rgba(212,160,23,0.07),transparent_65%)]" />
-
-                <div className="flex items-start justify-between mb-6">
-                  <span className="text-[11px] font-bold text-[#D4A017] tracking-[0.18em]">{number}</span>
-                  <span className="text-[10px] uppercase tracking-[0.14em] text-[#475569] font-semibold text-right leading-snug max-w-[120px]">
-                    {domain}
-                  </span>
-                </div>
-
-                <h3 className="text-[18px] font-bold text-white leading-snug mb-4
-                               group-hover:text-[#F0C84A] transition-colors duration-300">
-                  {title}
-                </h3>
-
-                <div className="border-l-2 border-[#D4A017]/50 group-hover:border-[#D4A017] pl-4 mb-5 transition-colors duration-300">
-                  <p className="text-[13px] font-semibold text-[#CBD5E1] leading-[1.65] italic">{why}</p>
-                </div>
-
-                <p className="text-[13px] leading-[1.78] text-[#64748B] group-hover:text-[#94A3B8] transition-colors duration-300 flex-1">
-                  {what}
-                </p>
-
-                <div className="flex flex-wrap gap-1.5 mt-6 pt-5 border-t border-white/[0.07]">
-                  {tags.map((tag) => (
-                    <span
-                      key={tag}
-                      className="text-[10px] font-semibold uppercase tracking-[0.12em]
-                                 text-[#475569] group-hover:text-[#94A3B8]
-                                 bg-white/5 rounded-md px-2.5 py-1
-                                 transition-colors duration-300"
-                    >
-                      {tag}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-
-          <div className="mt-12 flex justify-center">
-            <a
-              href="#contact"
-              className="inline-flex items-center gap-2 border border-white/20 text-white
-                         px-6 py-3.5 rounded-lg text-[14px] font-semibold
-                         hover:bg-white/10 hover:border-white/30 transition-all duration-200"
-            >
-              {t.expertise.workWithMe}
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"
-                   className={isAr ? 'rotate-180' : ''}>
-                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
-            </a>
-          </div>
-
         </div>
       </section>
 
@@ -887,69 +1004,52 @@ export default function HomeClient() {
         </div>
       </section>
 
-      {/* ── FOOTER ──────────────────────────────────────────────── */}
-      <footer className="bg-[#0B1F3A] border-t border-white/10 px-6 lg:px-8 py-6">
-        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row
-                        items-start sm:items-center justify-between gap-5 sm:gap-4">
+      {/* ── ASCENDRA SIGNATURE ──────────────────────────────────── */}
+      <footer className="bg-[#0B1D33] border-t border-white/10 py-16 lg:py-20">
+        <div className="flex flex-col items-center text-center gap-5 px-6">
 
-          <div>
-            <div className="flex items-center gap-2 mb-1">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#D4A017]" />
-              <span className="text-[13px] text-white/60 font-medium">{t.footer.personName}</span>
-            </div>
-            <p className="text-[11px] text-white/25 pl-[18px]">{t.footer.tagline}</p>
-          </div>
+          {/* Eyebrow */}
+          <p className="text-[10px] uppercase tracking-[0.30em] font-semibold text-[#8A97A8]">
+            {t.footer.ascendraEyebrow}
+          </p>
 
-          <div className="flex flex-col items-start sm:items-center gap-2">
-            <div className="flex items-center gap-3">
-              <div className="w-12 h-px bg-white/18" />
-              <span className="text-[9px] text-white/45 uppercase tracking-[0.28em] font-semibold whitespace-nowrap">
-                {t.footer.designedBy}
-              </span>
-              <div className="w-12 h-px bg-white/18" />
-            </div>
+          {/* Logo mark */}
+          <Image
+            src="/ASCENDRA_mark_gold_transparent.svg"
+            alt="ASCENDRA"
+            width={72}
+            height={72}
+            className="opacity-90"
+          />
 
-            <a
-              href={t.footer.agencyUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group relative inline-block
-                         text-[15px] font-bold tracking-[0.24em] uppercase
-                         text-white hover:text-[#D4A017]
-                         hover:scale-[1.05]
-                         transition-all duration-300 ease-out"
-            >
-              {t.footer.agencyName}
-              <span className="absolute bottom-[-2px] left-0 h-px w-0 bg-[#D4A017]
-                               group-hover:w-full transition-[width] duration-300 ease-out" />
-            </a>
+          {/* Wordmark */}
+          <p className="text-[clamp(1.6rem,4vw,2.4rem)] font-bold tracking-[0.32em] uppercase
+                        text-[#F3E7CB] [font-family:Georgia,'Times_New_Roman',serif]">
+            {t.footer.ascendraWordmark}
+          </p>
 
-            <p className="text-[9px] text-white/40 tracking-[0.24em] uppercase font-medium">
-              {t.footer.agencyTagline}
-            </p>
+          {/* Gold underline */}
+          <div className="w-20 h-[2px] rounded-full bg-[#D4AF37]" />
 
-            <a
-              href={t.footer.agencyUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group relative inline-flex items-center gap-1
-                         text-[10.5px] text-[#D4A017] font-semibold tracking-wide
-                         hover:text-[#F0C84A] hover:scale-[1.03]
-                         transition-all duration-200 ease-out"
-            >
-              <span className="relative">
-                {t.footer.agencyName}
-                <span className="absolute bottom-[-1px] left-0 h-px w-0 bg-current
-                                 group-hover:w-full transition-[width] duration-300 ease-out" />
-              </span>
-              <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true"
-                   className="opacity-70 group-hover:opacity-100 group-hover:translate-x-px
-                              group-hover:-translate-y-px transition-all duration-200">
-                <path d="M1.5 8.5L8.5 1.5M5 1.5h3.5v3.5" stroke="currentColor"
-                      strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
-            </a>
-          </div>
+          {/* Link */}
+          <a
+            href={t.footer.ascendraLinkHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 text-[13px] font-semibold
+                       text-[#E0A82E] hover:opacity-75 transition-opacity duration-200"
+          >
+            {t.footer.ascendraLinkLabel}
+            <svg width="11" height="11" viewBox="0 0 11 11" fill="none" aria-hidden="true">
+              <path d="M1.5 9.5L9.5 1.5M6 1.5h3.5v3.5" stroke="currentColor"
+                    strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </a>
+
+          {/* Copyright */}
+          <p className="text-[10px] mt-2 text-[#8A97A8]">
+            {t.footer.tagline}
+          </p>
 
         </div>
       </footer>

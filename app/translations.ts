@@ -280,6 +280,110 @@ export const T = {
       ],
     },
 
+    statsBar: {
+      items: [
+        { value: '13+', label: 'Years of Experience' },
+        { value: 'PhD', label: 'Project Management' },
+        { value: '7', label: 'Published Papers' },
+        { value: 'FIDIC', label: 'Certified Practitioner (FCP)' },
+      ],
+    },
+
+    trackRecord: {
+      sectionLabel: 'Track Record',
+      h2: 'Track Record',
+      sub: 'Selected large-scale infrastructure and construction programmes.',
+      cards: [
+        {
+          number: '01',
+          title: 'National Drinking-Water & Sanitation Networks',
+          scope: 'Hayat Karima programme — Assiut, Damietta, Qalyubia, Giza',
+          scale: 'National Infrastructure · Egypt',
+        },
+        {
+          number: '02',
+          title: 'Armed Forces Infrastructure',
+          scope: 'Waste-water lifting stations & treatment plants — Sohag, Dakahlia, Sharqiyah',
+          scale: 'Government · EPC',
+        },
+        {
+          number: '03',
+          title: 'Jefera Project',
+          scope: '100 core-and-shell residential units',
+          scale: 'EGP 900 M',
+        },
+        {
+          number: '04',
+          title: 'Joules Project',
+          scope: '4 phases × 60 finishing units',
+          scale: 'EGP 700 M',
+        },
+        {
+          number: '05',
+          title: 'KSA Construction & Maintenance',
+          scope: 'Sewage networks (Buqayq), road upgrades, marine site preparation',
+          scale: 'Saudi Arabia · Multi-scope',
+        },
+        {
+          number: '06',
+          title: 'Agriculture & Land Development',
+          scope: "Al-Dhaba'a axis and national sustainable-agriculture schemes",
+          scale: 'National Development · Egypt',
+        },
+      ],
+    },
+
+    research: {
+      sectionLabel: 'Research & Publications',
+      h2: 'Research & Publications',
+      sub: 'Peer-reviewed work on optimisation and interface management in construction.',
+      viewPaper: 'View Paper',
+      papers: [
+        {
+          number: '01',
+          title: 'Full-Stack Web Development Interface Management System for Mega Projects',
+          venue: 'PES Journal, Vol. 7 No. 1 (2024)',
+          fileUrl: '/certs/pes-author.pdf',
+        },
+        {
+          number: '02',
+          title: 'Developing an Interface Management for Mega Projects',
+          venue: '16th ICSGE, Ain Shams University (2024)',
+          fileUrl: null,
+        },
+        {
+          number: '03',
+          title: 'Elitist Multi-Objective Genetic Algorithms for Time-Cost Trade-off in Construction',
+          venue: '15th ICSGE, Ain Shams University',
+          fileUrl: null,
+        },
+        {
+          number: '04',
+          title: 'Multi-Objective Genetic Algorithm Optimisation in Construction Management',
+          venue: 'ASAT Conference (2017)',
+          fileUrl: null,
+        },
+        {
+          number: '05',
+          title: 'Generalised Julia Algorithm in Construction Management Optimisation',
+          venue: 'Technology Conference, San Francisco (2016)',
+          fileUrl: null,
+        },
+        {
+          number: '06',
+          title: 'Simplified Genetic Time-Cost Optimisation for Construction Projects',
+          venue: 'London (2016)',
+          fileUrl: null,
+        },
+        {
+          number: '07',
+          title: 'Construction Management Optimisation',
+          venue: 'Tanta University Conference (2019)',
+          fileUrl: null,
+        },
+      ],
+    },
+
     contact: {
       sectionLabel: 'Contact',
       h2: "Let's Build Something Right",
@@ -303,6 +407,10 @@ export const T = {
       personName: 'Abdallah Hosny',
       agencyName: 'AH Portfolio',
       agencyUrl: '#',
+      ascendraEyebrow: 'DESIGNED & DEVELOPED BY',
+      ascendraWordmark: 'ASCENDRA',
+      ascendraLinkLabel: 'ascendrabyhosam.com',
+      ascendraLinkHref: 'https://ascendrabyhosam.com',
     },
   },
 
@@ -588,6 +696,110 @@ export const T = {
       ],
     },
 
+    statsBar: {
+      items: [
+        { value: '١٣+', label: 'سنة خبرة' },
+        { value: 'PhD', label: 'دكتوراه إدارة مشاريع' },
+        { value: '٧', label: 'أبحاث منشورة' },
+        { value: 'FIDIC', label: 'ممارس عقود معتمد (FCP)' },
+      ],
+    },
+
+    trackRecord: {
+      sectionLabel: 'سجل المشاريع',
+      h2: 'سجل المشاريع',
+      sub: 'مختارات من مشاريع البنية التحتية والإنشاءات الكبرى.',
+      cards: [
+        {
+          number: '٠١',
+          title: 'شبكات مياه الشرب والصرف الصحي القومية',
+          scope: 'برنامج حياة كريمة — أسيوط، دمياط، القليوبية، الجيزة',
+          scale: 'بنية تحتية وطنية · مصر',
+        },
+        {
+          number: '٠٢',
+          title: 'بنية تحتية للقوات المسلحة',
+          scope: 'محطات رفع ومعالجة مياه الصرف الصحي — سوهاج، الدقهلية، الشرقية',
+          scale: 'حكومي · EPC',
+        },
+        {
+          number: '٠٣',
+          title: 'مشروع جيفيرا',
+          scope: '١٠٠ وحدة سكنية بالهيكل الأساسي',
+          scale: '٩٠٠ مليون جنيه',
+        },
+        {
+          number: '٠٤',
+          title: 'مشروع جولز',
+          scope: '٤ مراحل × ٦٠ وحدة تشطيب',
+          scale: '٧٠٠ مليون جنيه',
+        },
+        {
+          number: '٠٥',
+          title: 'إنشاء وصيانة بالمملكة العربية السعودية',
+          scope: 'شبكات صرف (بقيق)، تطوير طرق، تجهيز مواقع بحرية',
+          scale: 'المملكة العربية السعودية · متعدد النطاقات',
+        },
+        {
+          number: '٠٦',
+          title: 'التنمية الزراعية وتطوير الأراضي',
+          scope: 'محور الضبعة ومشاريع الزراعة المستدامة الوطنية',
+          scale: 'تنمية وطنية · مصر',
+        },
+      ],
+    },
+
+    research: {
+      sectionLabel: 'الأبحاث والمنشورات',
+      h2: 'الأبحاث والمنشورات',
+      sub: 'أبحاث محكّمة في تحسين الأداء وإدارة الواجهات في الإنشاءات.',
+      viewPaper: 'عرض البحث',
+      papers: [
+        {
+          number: '٠١',
+          title: 'Full-Stack Web Development Interface Management System for Mega Projects',
+          venue: 'مجلة PES، م٧ ع١ (٢٠٢٤)',
+          fileUrl: '/certs/pes-author.pdf',
+        },
+        {
+          number: '٠٢',
+          title: 'Developing an Interface Management for Mega Projects',
+          venue: 'المؤتمر الدولي السادس عشر للهندسة الإنشائية، جامعة عين شمس (٢٠٢٤)',
+          fileUrl: null,
+        },
+        {
+          number: '٠٣',
+          title: 'Elitist Multi-Objective Genetic Algorithms for Time-Cost Trade-off in Construction',
+          venue: 'المؤتمر الدولي الخامس عشر للهندسة الإنشائية، جامعة عين شمس',
+          fileUrl: null,
+        },
+        {
+          number: '٠٤',
+          title: 'Multi-Objective Genetic Algorithm Optimisation in Construction Management',
+          venue: 'مؤتمر ASAT (٢٠١٧)',
+          fileUrl: null,
+        },
+        {
+          number: '٠٥',
+          title: 'Generalised Julia Algorithm in Construction Management Optimisation',
+          venue: 'مؤتمر التكنولوجيا، سان فرانسيسكو (٢٠١٦)',
+          fileUrl: null,
+        },
+        {
+          number: '٠٦',
+          title: 'Simplified Genetic Time-Cost Optimisation for Construction Projects',
+          venue: 'لندن (٢٠١٦)',
+          fileUrl: null,
+        },
+        {
+          number: '٠٧',
+          title: 'Construction Management Optimisation',
+          venue: 'مؤتمر جامعة طنطا (٢٠١٩)',
+          fileUrl: null,
+        },
+      ],
+    },
+
     contact: {
       sectionLabel: 'تواصل',
       h2: 'لنُنجز شيئًا صحيحًا',
@@ -610,6 +822,10 @@ export const T = {
       personName: 'عبدالله حسني',
       agencyName: 'AH Portfolio',
       agencyUrl: '#',
+      ascendraEyebrow: 'DESIGNED & DEVELOPED BY',
+      ascendraWordmark: 'ASCENDRA',
+      ascendraLinkLabel: 'ascendrabyhosam.com',
+      ascendraLinkHref: 'https://ascendrabyhosam.com',
     },
   },
 } as const
