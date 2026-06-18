@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect x="16" y="16" width="480" height="480" rx="112" ry="112" fill="#13233F"/>
+  <g fill="#D89B22">
+    <!-- A (bold, balanced to match H) -->
+    <path d="M88 360 L146 152 L196 152 L254 360 L206 360 L196 320 L146 320 L136 360 Z M156 282 L186 282 L171 220 Z"/>
+    <!-- H -->
+    <rect x="288" y="152" width="46" height="208"/>
+    <rect x="378" y="152" width="46" height="208"/>
+    <rect x="288" y="233" width="136" height="46"/>
+  </g>
+</svg>
